@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Map | Asa Quackers</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Asa Quackers</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Collection</a></li>
+          <li><a href="tour-map.html" class="nav-link active">Tour Map</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container map-page">
+
+    <h1 class="map-title">Follow the tour</h1>
+    <p class="map-intro">
+      Grab your walking shoes. Start at pin 1, follow the brown route from stop
+      to stop, and collect all seven Asa Quackers along the way.
+    </p>
+
+    <div class="map-layout">
+
+      <!-- The map with clickable pins -->
+      <div class="map">
+        <img src="images/campus-map.jpg" alt="Map of Lehigh's Asa Packer campus with the tour route">
+
+        <span class="start-note">Start here! →</span>
+        <!--
+          Pin positioning: I used AI (Claude) to help with this part. It helped me
+          convert each pin's location in my Figma map into percentages
+          (pin x ÷ 864px map width, pin y ÷ 640px map height) and set up
+          the CSS that places the pins on top of the map image.
+        -->
+          <!-- aria-label is an accessibility label for screen readers; it describes where this numbered map link goes. -->
+        <a href="building-01.html" class="pin" style="--x: 22.3%; --y: 73.8%; --badge: var(--duck-1);" aria-label="Stop 1: Alumni Memorial Building">1</a>
+        <a href="building-02.html" class="pin" style="--x: 38.5%; --y: 86.3%; --badge: var(--duck-2);" aria-label="Stop 2: Clayton University Center">2</a>
+        <a href="building-03.html" class="pin" style="--x: 51.5%; --y: 76.6%; --badge: var(--duck-3);" aria-label="Stop 3: Linderman Library">3</a>
+        <a href="building-04.html" class="pin" style="--x: 79.1%; --y: 35.0%; --badge: var(--duck-4);" aria-label="Stop 4: Business Innovation Building">4</a>
+        <a href="building-05.html" class="pin" style="--x: 71.8%; --y: 49.5%; --badge: var(--duck-5);" aria-label="Stop 5: Wilbur Powerhouse">5</a>
+        <a href="building-06.html" class="pin" style="--x: 55.0%; --y: 19.4%; --badge: var(--duck-6);" aria-label="Stop 6: Health, Science and Technology">6</a>
+        <a href="building-07.html" class="pin" style="--x: 39.0%; --y: 34.7%; --badge: var(--duck-7);" aria-label="Stop 7: Fairchild-Martindale Library">7</a>
+      </div>
+
+      <!-- The list of stops -->
+      <ol class="stop-list">
+        <li>
+          <a href="building-01.html" class="stop-row" style="--badge: var(--duck-1);">
+            <span class="stop-num">1</span>
+            <span class="stop-info">
+              <span class="stop-name">Alumni Memorial Building</span>
+              <span class="stop-duck">Duck No. 01</span>
+            </span>
+            <span class="stop-arrow">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="building-02.html" class="stop-row" style="--badge: var(--duck-2);">
+            <span class="stop-num">2</span>
+            <span class="stop-info">
+              <span class="stop-name">Clayton University Center</span>
+              <span class="stop-duck">Duck No. 02</span>
+            </span>
+            <span class="stop-arrow">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="building-03.html" class="stop-row" style="--badge: var(--duck-3);">
+            <span class="stop-num">3</span>
+            <span class="stop-info">
+              <span class="stop-name">Linderman Library</span>
+              <span class="stop-duck">Duck No. 03</span>
+            </span>
+            <span class="stop-arrow">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="building-04.html" class="stop-row" style="--badge: var(--duck-4);">
+            <span class="stop-num">4</span>
+            <span class="stop-info">
+              <span class="stop-name">Business Innovation Building</span>
+              <span class="stop-duck">Duck No. 04</span>
+            </span>
+            <span class="stop-arrow">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="building-05.html" class="stop-row" style="--badge: var(--duck-5);">
+            <span class="stop-num">5</span>
+            <span class="stop-info">
+              <span class="stop-name">Wilbur Powerhouse</span>
+              <span class="stop-duck">Duck No. 05</span>
+            </span>
+            <span class="stop-arrow">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="building-06.html" class="stop-row" style="--badge: var(--duck-6);">
+            <span class="stop-num">6</span>
+            <span class="stop-info">
+              <span class="stop-name">Health, Science &amp; Technology</span>
+              <span class="stop-duck">Duck No. 06</span>
+            </span>
+            <span class="stop-arrow">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="building-07.html" class="stop-row" style="--badge: var(--duck-7);">
+            <span class="stop-num">7</span>
+            <span class="stop-info">
+              <span class="stop-name">Fairchild-Martindale Library</span>
+              <span class="stop-duck">Duck No. 07</span>
+            </span>
+            <span class="stop-arrow">→</span>
+          </a>
+        </li>
+      </ol>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Curated by Eireann Walsh · Web Design · Fall 2026</p>
+      <a href="tour-map.html" class="footer-link">Follow the tour route →</a>
+    </div>
+  </footer>
+
+</body>
+</html>

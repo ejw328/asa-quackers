@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clayton University Center | Asa Quackers</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Asa Quackers</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Collection</a></li>
+          <li><a href="tour-map.html" class="nav-link">Tour Map</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container stop-page">
+
+    <!-- Title + stop navigation -->
+    <section class="stop-intro">
+      <p class="stop-label">Stop 02 of 7</p>
+      <h1 class="stop-title">Clayton University Center</h1>
+
+      <div class="stop-meta">
+        <p class="duck-line">Home of Duck No. 02</p>
+
+        <nav class="stepper" aria-label="Jump to a stop">
+          <span class="stepper-label">Jump to a stop</span>
+          <a href="building-01.html" class="step" style="--badge: var(--duck-1);">1</a>
+          <a href="building-02.html" class="step current" style="--badge: var(--duck-2);" aria-current="page">2</a>
+          <a href="building-03.html" class="step" style="--badge: var(--duck-3);">3</a>
+          <a href="building-04.html" class="step" style="--badge: var(--duck-4);">4</a>
+          <a href="building-05.html" class="step" style="--badge: var(--duck-5);">5</a>
+          <a href="building-06.html" class="step" style="--badge: var(--duck-6);">6</a>
+          <a href="building-07.html" class="step" style="--badge: var(--duck-7);">7</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Big building photo + duck polaroid -->
+    <section class="stop-hero">
+      <img class="stop-photo" src="images/universitycenter.jpg" alt="Clayton University Center on Lehigh's campus">
+      <figure class="polaroid stop-polaroid">
+        <img src="images/duck-02.jpg" alt="Duck No. 02, the Asa Quacker found at Clayton UC">
+        <figcaption>Duck No. 02</figcaption>
+      </figure>
+    </section>
+
+    <!-- About + artifact card -->
+    <section class="stop-details">
+      <div class="stop-text">
+        <h2>About this stop</h2>
+        <p>
+          The "original Lehigh," Clayton UC was first called Packer Hall and was the first
+          building built for the university. It reopened in 2025 as a true student hub: the
+          first floor has a "living room" around an original fireplace, a smart mart and an
+          open eatery, the second floor hosts student clubs and affinity centers, and the
+          third floor has The Pub and a game room.
+        </p>
+
+        <blockquote class="tour-quote">
+          <p class="quote-label">What I say on the tour</p>
+          <p class="quote-text">"Come back and eat here after the tour! There are 17 dining options on campus, and the UC is a great place to start."</p>
+        </blockquote>
+      </div>
+
+      <aside class="artifact-card">
+        <p class="quote-label">Artifact card</p>
+        <h3 class="artifact-name">Duck No. 02</h3>
+        <dl class="artifact-facts">
+          <div>
+            <dt>Color</dt>
+            <dd><span class="swatch" style="--swatch: #3CBEAA;"></span>Teal</dd>
+          </div>
+          <div>
+            <dt>Found at</dt>
+            <dd>Clayton University Center</dd>
+          </div>
+          <div>
+            <dt>Made at</dt>
+            <dd>Wilbur Powerhouse</dd>
+          </div>
+          <div>
+            <dt>Made by</dt>
+            <dd>3D printer</dd>
+          </div>
+          <div>
+            <dt>Collected</dt>
+            <dd>03/19/2026</dd>
+          </div>
+        </dl>
+        <p class="artifact-note">Printed to calibrate Wilbur's 3D printers, then handed out on campus tours.</p>
+      </aside>
+    </section>
+
+    <!-- Previous / next -->
+    <nav class="stop-nav" aria-label="Previous and next stop">
+      <a href="building-01.html" class="stop-nav-card prev">
+        <span class="stop-nav-eyebrow">← Stop 01</span>
+        <span class="stop-nav-title">Alumni Memorial Building</span>
+      </a>
+      <a href="building-03.html" class="stop-nav-card next">
+        <span class="stop-nav-eyebrow">Next: Stop 03 →</span>
+        <span class="stop-nav-title">Linderman Library</span>
+      </a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Curated by Eireann Walsh · Web Design · Fall 2026</p>
+      <a href="tour-map.html" class="footer-link">Follow the tour route →</a>
+    </div>
+  </footer>
+
+</body>
+</html>

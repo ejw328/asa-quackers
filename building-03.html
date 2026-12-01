@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linderman Library | Asa Quackers</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Asa Quackers</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Collection</a></li>
+          <li><a href="tour-map.html" class="nav-link">Tour Map</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container stop-page">
+
+    <!-- Title + stop navigation -->
+    <section class="stop-intro">
+      <p class="stop-label">Stop 03 of 7</p>
+      <h1 class="stop-title">Linderman Library</h1>
+
+      <div class="stop-meta">
+        <p class="duck-line">Home of Duck No. 03</p>
+
+        <nav class="stepper" aria-label="Jump to a stop">
+          <span class="stepper-label">Jump to a stop</span>
+          <a href="building-01.html" class="step" style="--badge: var(--duck-1);">1</a>
+          <a href="building-02.html" class="step" style="--badge: var(--duck-2);">2</a>
+          <a href="building-03.html" class="step current" style="--badge: var(--duck-3);" aria-current="page">3</a>
+          <a href="building-04.html" class="step" style="--badge: var(--duck-4);">4</a>
+          <a href="building-05.html" class="step" style="--badge: var(--duck-5);">5</a>
+          <a href="building-06.html" class="step" style="--badge: var(--duck-6);">6</a>
+          <a href="building-07.html" class="step" style="--badge: var(--duck-7);">7</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Big building photo + duck polaroid -->
+    <section class="stop-hero">
+      <img class="stop-photo" src="images/linderman.jpg" alt="Linderman Library on Lehigh's campus">
+      <figure class="polaroid stop-polaroid">
+        <img src="images/duck-03.jpg" alt="Duck No. 03, the Asa Quacker found at Linderman">
+        <figcaption>Duck No. 03</figcaption>
+      </figure>
+    </section>
+
+    <!-- About + artifact card -->
+    <section class="stop-details">
+      <div class="stop-text">
+        <h2>About this stop</h2>
+        <p>
+          Linderman is Lehigh's Humanities and Social Sciences library, with special
+          collections like medieval manuscripts, rare books and 16th–17th century atlases.
+          Look for the gold leafing and fireplace in the Reading Room, and the stained glass
+          window and spiral staircase in the Rotunda. It also has classrooms, computer labs
+          and study spaces.
+        </p>
+
+        <blockquote class="tour-quote">
+          <p class="quote-label">What I say on the tour</p>
+          <p class="quote-text">"Fun fact: during WWII the stained glass had to be covered, because our steel production made the Lehigh Valley a target for bombers!"</p>
+        </blockquote>
+      </div>
+
+      <aside class="artifact-card">
+        <p class="quote-label">Artifact card</p>
+        <p>To be determined</p>
+      </aside>
+    </section>
+
+    <!-- Previous / next -->
+    <nav class="stop-nav" aria-label="Previous and next stop">
+      <a href="building-02.html" class="stop-nav-card prev">
+        <span class="stop-nav-eyebrow">← Stop 02</span>
+        <span class="stop-nav-title">Clayton University Center</span>
+      </a>
+      <a href="building-04.html" class="stop-nav-card next">
+        <span class="stop-nav-eyebrow">Next: Stop 04 →</span>
+        <span class="stop-nav-title">Business Innovation Building (BIB)</span>
+      </a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Curated by Eireann Walsh · Web Design · Fall 2026</p>
+      <a href="tour-map.html" class="footer-link">Follow the tour route →</a>
+    </div>
+  </footer>
+
+</body>
+</html>
