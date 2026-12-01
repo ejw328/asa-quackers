@@ -14,14 +14,20 @@
   --cream: #FFF7F5;       /* text on brown */
   --white: #FFFFFF;
 
-  /* duck badge colors, stops 1–7 */
-  --duck-1: #D2C6F7;
-  --duck-2: #F7C6D6;
-  --duck-3: #C6F7D1;
-  --duck-4: #F7E7C6;
-  --duck-5: #BD9B9B;
-  --duck-6: #C6F7EA;
-  --duck-7: #F7C6C7;
+  /* duck badge colors, stops 1–7 (matched to the real ducks) */
+  --duck-1: #F7C64A;  /* yellow */
+  --duck-2: #5CCBB8;  /* teal */
+  --duck-3: #F2A9C1;  /* pink */
+  --duck-4: #FF8A3D;  /* orange */
+  /*
+    Striped badges (ducks 5 and 6): I used AI (Claude) to help with this part.
+    repeating-linear-gradient makes stripes by having two colors meet at the
+    same point (25%), which creates a hard edge instead of a fade. 180deg makes
+    the stripes run horizontally, and the 0–50% pattern repeats to fill the shape.
+  */
+  --duck-5: repeating-linear-gradient(180deg, #F4EFE9 0 25%, #A07A5C 25% 50%);  /* brown + white stripes */
+  --duck-6: repeating-linear-gradient(180deg, #F6B51E 0 25%, #A07A5C 25% 50%);  /* brown + gold stripes */
+  --duck-7: #5B9BD5;  /* blue */
 
   /* fonts */
   --font-heading: "Fredoka", sans-serif;
@@ -811,16 +817,19 @@ h1, h2, h3 {
   }
 }
 
-/* =========================================
-   ARTIFACT CARD DETAILS (museum-label style)
-   ========================================= */
+/* ARTIFACT CARD DETAILS  */
 
 .artifact-name {
   margin: 4px 0 14px;
   font-size: 26px;
 }
 
-/* <dl> = a list of label/value pairs */
+/*
+  <dl> = description list: a list of label/value pairs
+  (<dt> = the label, like "Color"; <dd> = the value, like "Teal").
+  Source: MDN Web Docs, "<dl>: The Description List element"
+  https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dl
+*/
 .artifact-facts {
   margin: 0 0 16px;
 }
@@ -864,11 +873,9 @@ h1, h2, h3 {
   color: var(--rose);
 }
 
-/* =========================================
-   BUILDING PAGES: photo + polaroid shrink with the screen
+/* BUILDING PAGES: photo + polaroid shrink with the screen
    clamp(smallest, preferred, largest) — the preferred value uses vw
-   (1vw = 1% of the screen width), so it scales smoothly as the window shrinks.
-   ========================================= */
+   (1vw = 1% of the screen width), so it scales smoothly as the window shrinks.*/
 
 .stop-hero {
   margin-bottom: clamp(48px, 9vw, 120px);
@@ -893,4 +900,9 @@ h1, h2, h3 {
 .stop-polaroid figcaption {
   margin-top: clamp(4px, 0.7vw, 10px);
   font-size: clamp(16px, 2vw, 28px);
+}
+
+/* keep artifact labels ("Found at") on one line */
+.artifact-facts dt {
+  white-space: nowrap;
 }
