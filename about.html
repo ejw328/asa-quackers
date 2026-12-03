@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Asa Quackers</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Asa Quackers</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Collection</a></li>
+          <li><a href="tour-map.html" class="nav-link">Tour Map</a></li>
+          <li><a href="about.html" class="nav-link active">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. Meet the Asa Quacker -->
+    <section class="about-hero">
+      <div class="container about-hero-inner">
+        <div class="about-hero-text">
+          <p class="eyebrow">About the collection</p>
+          <h1 class="about-title">Meet the Asa&nbsp;Quacker</h1>
+          <p class="about-lead">
+            Lehigh University was founded in 1865 by Asa Packer. Today his face shows up
+            on a tiny 3D-printed duck: the Asa Quacker.
+          </p>
+          <p>
+            The ducks are printed every day in Wilbur Powerhouse to calibrate the 3D printers,
+            then handed out around campus. This site collects seven of them, one for each
+            building I visit as a tour guide, so you can follow the ducks and walk the tour yourself.
+          </p>
+        </div>
+
+        <figure class="polaroid about-polaroid">
+          <video src="images/duck-spin.mp4" autoplay loop muted playsinline
+                 aria-label="An Asa Quacker duck spinning to show all sides"></video>
+          <figcaption>Spinning for the camera</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="container about-page">
+
+      <!-- 2. About the curator -->
+      <section class="about-section about-curator">
+        <figure class="polaroid curator-polaroid">
+          <img src="images/tour-guide.jpg" alt="Eireann Walsh in a Lehigh t-shirt">
+          <figcaption>Your tour guide!</figcaption>
+        </figure>
+
+        <div class="curator-text">
+        <h2>About the curator</h2>
+        <p>
+          Hi, I'm <strong>Eireann Walsh</strong>, a Lehigh Admissions tour guide studying
+          Supply Chain Management with a minor in Graphic Design (class of 2028).
+        </p>
+        <p>
+          On every tour I take visitors into the same seven buildings. I thought it would be fun to collect an
+          Asa Quacker at each stop and turn the route I already know by heart into a
+         an interactive experience. Creating this website has been one of the highlights of my semester, and I'm excited for people to take a look!
+        </p>
+        </div>
+      </section>
+
+      <!-- 3. How I made this site -->
+      <section class="about-section">
+        <h2>How I made this site</h2>
+        <ol class="process-list">
+          <li style="--badge: var(--duck-1);">
+            <span class="process-num">1</span>
+            <h3>Designed it in Figma</h3>
+            <p>Low-fidelity wireframes first, then high-fidelity screens for desktop, iPad and iPhone.</p>
+          </li>
+          <li style="--badge: var(--duck-2);">
+            <span class="process-num">2</span>
+            <h3>Photographed the ducks</h3>
+            <p>Shot each duck on a plain background and edited the photos in Lightroom.</p>
+          </li>
+          <li style="--badge: var(--duck-3);">
+            <span class="process-num">3</span>
+            <h3>Wrote the tour content</h3>
+            <p>Used my tour script and the Admissions tour manual for every stop.</p>
+          </li>
+          <li style="--badge: var(--duck-4);">
+            <span class="process-num">4</span>
+            <h3>Coded it in VS Code</h3>
+            <p>Built every page with HTML and CSS, including layouts that adapt to phones.</p>
+          </li>
+          <li style="--badge: var(--duck-7);">
+            <span class="process-num">5</span>
+            <h3>Published it on GitHub Pages</h3>
+            <p>Uploaded the site to GitHub so it works on any device.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 4. Credits -->
+      <section class="about-section">
+        <h2>Credits &amp; sources</h2>
+        <dl class="credits">
+          <div>
+            <dt>Campus map</dt>
+            <dd>Lehigh University, Asa Packer Campus map</dd>
+          </div>
+          <div>
+            <dt>Building photos</dt>
+            <dd>
+              Fairchild-Martindale Library: Lehigh University,
+              <a href="https://its.lehigh.edu/spaces">its.lehigh.edu/spaces</a><br>
+              [add sources for the other building photos]
+            </dd>
+          </div>
+          <div>
+            <dt>Duck photos</dt>
+            <dd>Photographed and edited by Eireann Walsh</dd>
+          </div>
+          <div>
+            <dt>Tour content</dt>
+            <dd>My tour script and the Lehigh Admissions campus tour manual</dd>
+          </div>
+          <div>
+            <dt>Fonts</dt>
+            <dd>Fredoka, Inter and Caveat from <a href="https://fonts.google.com/">Google Fonts</a></dd>
+          </div>
+          <div>
+            <dt>References</dt>
+            <dd>
+              MDN Web Docs:
+              <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dl">&lt;dl&gt; description list</a>,
+              <a href="https://developer.mozilla.org/docs/Web/CSS/clamp()">clamp()</a>
+            </dd>
+          </div>
+          <div>
+            <dt>AI assistance</dt>
+            <dd>I used Claude (AI) to help with map pin positioning, the striped badge colors and responsive sizing. These parts are marked with comments in my code.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- Call to action -->
+      <a href="building-01.html" class="about-cta">
+        <span class="about-cta-title">Ready to collect them all?</span>
+        <span class="about-cta-link">Start the tour at Stop 01 →</span>
+      </a>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Curated by Eireann Walsh · Web Design · Fall 2026</p>
+      <a href="tour-map.html" class="footer-link">Follow the tour route →</a>
+    </div>
+  </footer>
+
+</body>
+</html>
